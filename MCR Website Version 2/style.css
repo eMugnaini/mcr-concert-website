@@ -1,0 +1,100 @@
+.skip-link {
+  position: absolute;
+  left: -9999px; /* Hides it off-screen */
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  z-index: -999; /* Ensures it's behind other content when hidden */
+}
+
+.skip-link:focus {
+  left: auto; /* Brings it into view */
+  top: auto;
+  width: auto;
+  height: auto;
+  overflow: auto;
+  z-index: 999; /* Brings it to the front when focused */
+  padding: 10px;
+  background-color: #EEE;
+  color: #333;
+  border: 1px solid #333;
+  text-decoration: none;
+}
+header {
+  text-align: center;
+  color: maroon;
+  margin: 10px 0 20px 0;
+}
+
+header h1 {
+  background-color: #000;
+  font-family: "Lora", Garamond, serif;
+  font-weight: lighter; 
+}
+
+#mainHeaderImage {
+  border: solid 5px #000;
+}
+
+body {
+  background-color: darkgrey;
+  color: black;
+  font-family: 'Open Sans', Tahoma, sans-serif; 
+  padding-bottom: 80px;
+}
+
+p {
+  text-align: center;
+  color: black;
+}
+
+#pastconcerts,
+#upcoming {
+  background-color: #810707;
+  border: solid 5px black;
+  color: black;
+  max-width: 300px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 0;
+  list-style-position: inside;
+  text-align: center;
+}
+
+#pastconcerts {
+  padding: 10px 20px 10px 30px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+h2 {
+  font-size: 18px;
+  text-decoration: underline;
+  margin: 0 0 -5px 0;
+  text-align: center;
+  color: black;
+}
+
+#upcoming {
+  padding: 5px 20px 5px 30px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+footer {
+  text-align: center;
+  margin: 20px;
+}
+#cool,
+#loser {
+  font-size: 14px;
+  font-weight: bold;
+  border: 2px solid black;
+  padding: 2px 10px;
+  background-color: #810707;
+  color: black;
+  border-radius: 20px;
+  box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.5);
+}
